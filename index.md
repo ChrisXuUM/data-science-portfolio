@@ -1,9 +1,11 @@
 ---
 layout: default
-title: Chris Xu | Data Science Portfolio
+title: "Chris, Xu Zihan | Data Science Portfolio"
 ---
 
-# Chris Xu
+# Chris, Xu Zihan
+
+**Student ID:** UC328364
 
 I use Python and charts to explore questions about football.
 
