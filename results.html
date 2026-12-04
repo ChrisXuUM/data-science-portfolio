@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shot Efficiency and Home Advantage in the English Premier League</title>
+<style>
+:root { color: #152849; background: #fafbfe; font-family: "Times New Roman", serif; font-size: 18px; }
+* { box-sizing: border-box; } body { margin: 0; } a { color: #183d70; text-underline-offset: 3px; }
+header { background: #112748; color: #fff; padding: 58px max(6vw, 24px) 65px; border-bottom: 5px solid #d4a946; }
+header div, main { max-width: 1090px; margin: auto; } .author { font-size: 20px; color: #f0d389; }
+h1 { max-width: 1000px; font-size: clamp(42px, 5.7vw, 70px); line-height: 1.02; margin: 20px 0; }
+header p { max-width: 700px; line-height: 1.45; } main { padding: 0 25px 70px; }
+nav { display: flex; flex-wrap: wrap; gap: 12px 32px; border-bottom: 1px solid #c8d2e1; padding: 23px 0; }
+section { margin: 42px 0 58px; } h2 { font-size: clamp(31px, 4vw, 48px); margin: 0 0 12px; }
+p, figcaption { line-height: 1.5; max-width: 850px; } figure { margin: 21px 0 26px; }
+img { display: block; max-width: 100%; height: auto; background: white; border: 1px solid #d3dce8; }
+figcaption { margin-top: 9px; font-size: 17px; color: #33496b; } table { border-collapse: collapse; width: 100%; font-size: 18px; }
+th, td { text-align: right; padding: 11px 13px; border-bottom: 1px solid #c8d2e1; } th:first-child,td:first-child { text-align: left; }
+thead { background: #e8eef7; } .table { overflow-x: auto; } .detail { border-left: 4px solid #ad3348; padding-left: 15px; }
+</style></head><body>
+<header><div><span class="author">Chris Xu</span><h1>Shot Efficiency and Home Advantage in the English Premier League</h1><p>Completed CISC3015 analysis of 1,140 matches across the 2023–24, 2024–25 and 2025–26 seasons.</p></div></header>
+<main><nav aria-label="Project sections"><a href="#win-rates">Win rates</a><a href="#shots">Shots and goals</a><a href="#method">Data and method</a></nav>
+<section id="win-rates"><h2>Home and away win rates</h2><p>How far apart were the home and away win rates in each of the three seasons?</p>
+<figure><img src="figures/01_home_away_win_rates.png" alt="Compared with away teams, home teams won 13.7, 6.1, and 12.6 percentage points more often across the three seasons."><figcaption>Home teams won more often in all three seasons. The lead shrank from 13.7 percentage points in 2023–24 to 6.1 in 2024–25, then rose to 12.6 in 2025–26.</figcaption></figure>
+<div class="table"><table><thead><tr><th>Season</th><th>Home wins</th><th>Away wins</th><th>Draws</th><th>Gap (pp)</th></tr></thead><tbody><tr><td>2023–24</td><td>46.1%</td><td>32.4%</td><td>21.6%</td><td>+13.7</td></tr><tr><td>2024–25</td><td>40.8%</td><td>34.7%</td><td>24.5%</td><td>+6.1</td></tr><tr><td>2025–26</td><td>42.6%</td><td>30.0%</td><td>27.4%</td><td>+12.6</td></tr></tbody></table></div>
+<p>Each percentage uses 380 season matches, including draws. The gap is home percentage minus away percentage, calculated before rounding.</p></section>
+<section id="shots"><h2>Shots on target and goals</h2><p>How did full-time goals vary with shots on target for the same team in the same match?</p>
+<figure><img src="figures/02_shots_on_target_and_goals.png" alt="Full-time goals by shots on target for home and away match records. Larger markers show more teams at each pair of counts."><figcaption>Goals tended to rise with shots on target (r = 0.59). The 323 records with five shots on target ranged from zero to five goals. Of those, 47 ended with no goals.</figcaption></figure>
+<p class="detail">The files report match totals. Shot location, shot quality and individual shot outcomes are outside that level of detail.</p></section>
+<section id="method"><h2>Data and method</h2><p>I used pandas to check the three CSV files and calculate the win rates. Each match supplied two records for the shooting analysis, one for each side. I drew the figures in Matplotlib and saved the results in a Jupyter Notebook.</p>
+<p><a href="https://github.com/CHRISXH7/data-science-project">Project notebook and reproduction guide</a></p>
+<p><a href="https://football-data.co.uk/englandm.php">Season downloads from Football-Data.co.uk</a></p></section>
+</main></body></html>
